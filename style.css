@@ -1,0 +1,38 @@
+:root{--rouge:#c8102e;--sombre:#4a0410;--jaune:#ffd100}
+*{box-sizing:border-box;margin:0}
+body{background:var(--rouge);color:var(--jaune);font:1rem/1.5 Rubik,system-ui,sans-serif}
+h1,h2{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400}
+header{padding:6rem 5vw 3rem}
+h1{font-size:clamp(3rem,15vw,12rem);line-height:.95;text-transform:uppercase;text-shadow:.06em .06em 0 var(--sombre)}
+h1 span{display:block}
+section{padding:3rem 5vw}
+section+section{background:var(--jaune);color:var(--sombre)}
+h2{font-size:clamp(1.5rem,4vw,2.5rem);margin-bottom:1.5rem}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:1.5rem}
+video{width:100%;aspect-ratio:16/9;background:#000;border:4px solid var(--jaune)}
+figcaption{margin-top:.4rem;font-weight:600;overflow-wrap:anywhere}
+ul{list-style:none;padding:0}
+li{border-top:3px solid var(--sombre);padding:.9rem 0;overflow-wrap:anywhere}
+li a{display:flex;justify-content:space-between;gap:1rem;color:inherit;text-decoration:none;font-weight:600}
+li a:hover{text-decoration:underline}
+#discord{position:fixed;top:1rem;left:1rem;z-index:2;width:56px;height:56px;padding:10px;border:3px solid var(--sombre);border-radius:50%;background:var(--jaune);color:var(--sombre);cursor:pointer}
+#discord:hover{transform:scale(1.08)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#message{position:fixed;top:1.7rem;left:5.5rem;z-index:2;background:var(--sombre);color:var(--jaune);border-radius:6px;font-weight:600}
+#message:not(:empty){padding:.4rem .8rem}
+
+/* Rendu realiste : laque rouge et or metallique, sans animation lourde */
+body{background:radial-gradient(ellipse 90% 600px at 50% 0,#f0213f,transparent),linear-gradient(#a50c24,#3d020d);background-color:#3d020d}
+#erreur{padding:0 5vw;font-weight:600}
+h1{text-shadow:none;filter:drop-shadow(0 2px 0 #7a4b00) drop-shadow(0 12px 14px #0009)}
+h1 span,h2{background:linear-gradient(175deg,#fff7c2 10%,#ffd100 40%,#a86d00 58%,#ffe56b 75%,#c98a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{width:fit-content;max-width:100%}
+section+section{background:none;color:var(--jaune)}
+figure,ul{background:linear-gradient(160deg,#8d0a20,#4a0410);border:1px solid #ffd10066;border-radius:14px;box-shadow:inset 0 1px 0 #fff3,0 18px 30px -12px #000b}
+figure{padding:10px}
+ul{padding:0 1.2rem}
+video{border:2px solid #c98a00;border-radius:8px;display:block}
+li{border-top:1px solid #ffd10044}
+li:first-child{border:0}
+figcaption a{display:flex;justify-content:space-between;gap:1rem;color:var(--jaune)}
+#discord{border:2px solid #7a4b00;background:radial-gradient(circle at 35% 25%,#fff7c2,#ffd100 45%,#a86d00);box-shadow:inset 0 -3px 5px #0005,0 6px 14px #0008}
